@@ -4,6 +4,10 @@
  "sold": [],
  "snapshot": [
   {
+   "id": "JuRS52RYZvf",
+   "price": 0
+  },
+  {
    "id": "Jutf72sG1aw",
    "price": 389900
   },
@@ -68,7 +72,7 @@
    "price": 350000
   }
  ],
- "snapshot_date": "2026-11-27",
+ "snapshot_date": "2026-12-08",
  "not_on_site": {
   "JuOmHgaAqgN": "Rekreačný areál s jazerom pri Trenčianskych Tepliciach (1. inzerát) – čaká na pridanie na web; Samuel chcel fotky poslať sám, navrhnuté spojiť s JuwF0qyV0_S do jednej stránky.",
   "JuwF0qyV0_S": "Rekreačný areál s jazerom pri Trenčianskych Tepliciach (2. inzerát, rovnaká nehnuteľnosť) – spojiť s JuOmHgaAqgN.",
