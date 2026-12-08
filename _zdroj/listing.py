@@ -74,6 +74,59 @@ LISTINGS = {
             ('22.jpg', PLAN, 'img/byt-formula/22.jpg'),
         ],
     },
+    'brunovce': {
+        'marker': 'OBJEKT BRUNOVCE',
+        'folder': 'objekt-brunovce',
+        'aspect': '3 / 2',
+        'tag': 'Exkluzívne',
+        'title': 'Polyfunkčný objekt s nájomcami – pizzeria, 4 byty, 5 garáží',
+        'place': 'Brunovce, okr. Nové Mesto nad Váhom',
+        'price': 'Info v RK',
+        'per_m2': 'Cenu vám radi povieme osobne',
+        'facts': [
+            ('Typ', 'polyfunkčný objekt s nájomcami'), ('Úžitková plocha', 'cca 400 m²'), ('Zastavaná plocha', '300 m²'), ('Pozemok', '1 600 m²'),
+            ('Prízemie', 'pizzeria v nájme, 5 garáží'), ('Poschodie', '3-izbový byt, 3 garsónky, voľný nebytový priestor'),
+            ('Stavba', 'murovaná'), ('Kolaudácia', '2012'), ('Inžinierske siete', 'všetky'), ('Parkovanie', 'veľké parkovisko'),
+            ('Vlastníctvo', 'osobné'),
+        ],
+        'desc': [
+            'LUMERA Real Estate ponúka vo výhradnom zastúpení majiteľa na predaj zaujímavú investičnú príležitosť: zabehnutý polyfunkčný '
+            'objekt so stabilnými nájomcami v obci Brunovce, v blízkosti Piešťan a Nového Mesta nad Váhom. Objekt je dlhodobo v prevádzke '
+            'a prináša pravidelný príjem z nájmov. Nejde o projekt, ktorý treba ešte rozbiehať – nájomníci sú v ňom už dnes, takže budúci '
+            'majiteľ preberá fungujúcu investíciu.',
+            'Na prízemí je pizzeria v nájme so zabehnutou prevádzkou, 5 garáží a technické a sociálne zázemie. Na poschodí sú 3-izbový byt, '
+            '3 garsónky a voľný nebytový priestor po kaderníctve, vhodný na ďalší prenájom alebo vlastné podnikanie.',
+            'Úžitková plocha budovy je cca 400 m², zastavaná plocha 300 m² a pozemok má 1 600 m². Murovaná stavba bola skolaudovaná v roku 2012, '
+            'má všetky inžinierske siete, veľké parkovisko pre zákazníkov aj obyvateľov a priamy prístup z hlavnej cesty. Zastávky autobusu '
+            'sú v pešej dostupnosti. Objekt je v osobnom vlastníctve a k dispozícii je kompletná projektová dokumentácia.',
+            'Objekt leží na frekventovanej trase v hospodársky silnej oblasti medzi Piešťanmi a Novým Mestom nad Váhom, s rýchlym napojením '
+            'na diaľnicu D1 a viacerými priemyselnými podnikmi v okolí. Lokalita je preto vhodná na bývanie nájomníkov aj na prevádzkovanie služieb.',
+            'Prečo sa oplatí: príjem z nájmov beží od prvého dňa; byty, prevádzka a garáže sú v jednom objekte, takže príjem nestojí na jednom '
+            'nájomcovi; voľný priestor umožňuje príjem ďalej zvýšiť a vďaka veľkému pozemku je tu priestor aj na ďalšie rozšírenie.',
+            'Cena je na vyžiadanie. Podrobnejšie informácie o objekte a nájomných vzťahoch poskytneme vážnym záujemcom. '
+            'Pre viac informácií alebo dohodnutie obhliadky nás neváhajte kontaktovať.',
+        ],
+        'note': '',
+        'inzerat': 'https://www.nehnutelnosti.sk/detail/JuRS52RYZvf/lumera-predaj-polyfunkcneho-objektu-s-najomcami-pizzeria-4-byty-5-garazi-brunovce',
+        'photos': [
+            ('01.jpg', LOT, 'img/objekt-brunovce/01.jpg'),
+            ('02.jpg', REAL, 'img/objekt-brunovce/02.jpg'),
+            ('03.jpg', REAL, 'img/objekt-brunovce/03.jpg'),
+            ('04.jpg', REAL, 'img/objekt-brunovce/04.jpg'),
+            ('05.jpg', REAL, 'img/objekt-brunovce/05.jpg'),
+            ('06.jpg', REAL, 'img/objekt-brunovce/06.jpg'),
+            ('07.jpg', REAL, 'img/objekt-brunovce/07.jpg'),
+            ('08.jpg', REAL, 'img/objekt-brunovce/08.jpg'),
+            ('09.jpg', REAL, 'img/objekt-brunovce/09.jpg'),
+            ('10.jpg', REAL, 'img/objekt-brunovce/10.jpg'),
+            ('11.jpg', REAL, 'img/objekt-brunovce/11.jpg'),
+            ('12.jpg', REAL, 'img/objekt-brunovce/12.jpg'),
+            ('13.jpg', REAL, 'img/objekt-brunovce/13.jpg'),
+            ('14.jpg', REAL, 'img/objekt-brunovce/14.jpg'),
+            ('15.jpg', REAL, 'img/objekt-brunovce/15.jpg'),
+            ('16.jpg', REAL, 'img/objekt-brunovce/16.jpg'),
+        ],
+    },
     'byt28': {
         'marker': 'BYT 28. OKTÓBRA',
         'folder': 'byt-28-oktobra',

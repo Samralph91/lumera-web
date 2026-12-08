@@ -7,6 +7,7 @@ import json, re
 # href (canvas artboard) -> filter facts
 FACTS = {
     'Formula.dc.html':    dict(deal='kupa', type='byt', okres='Trenčín', price=389900, area=83, rooms=3, nov=True, park=True, order=0, kom=False),
+    'Brunovce.dc.html':   dict(deal='kupa', type='nebyt', okres='Nové Mesto nad Váhom', price=None, area=400, rooms=0, nov=False, park=True, order=0.5, kom=True),
     'Byt28.dc.html':      dict(deal='kupa', type='byt', okres='Trenčín', price=139900, area=67, rooms=3, nov=False, park=False, order=1, kom=False),
     'Zamarovce.dc.html':  dict(deal='kupa', type='pozemok', okres='Trenčín', price=143400, area=770, rooms=0, nov=False, park=False, order=2, kom=False),
     'Trebichava.dc.html': dict(deal='kupa', type='dom', okres='Bánovce nad Bebravou', price=12400, area=50, rooms=0, nov=False, park=False, order=3, kom=False),
@@ -20,7 +21,7 @@ FACTS = {
     'Turna.dc.html':      dict(deal='kupa', type='dom', okres='Trenčín', price=459900, area=110, rooms=4, nov=True, park=True, order=11, kom=False),
     'Odbojarov.dc.html':  dict(deal='prenajom', type='byt', okres='Trenčín', price=650, area=45, rooms=2, nov=True, park=True, order=12, kom=False),
 }
-OKRESY = ['Trenčín', 'Bánovce nad Bebravou', 'Myjava', 'Malacky', 'Nitra', 'Trnava']
+OKRESY = ['Trenčín', 'Bánovce nad Bebravou', 'Myjava', 'Malacky', 'Nitra', 'Nové Mesto nad Váhom', 'Trnava']
 DEALS = [('kupa', 'Kúpa'), ('prenajom', 'Prenájom'), ('', 'Všetko')]
 TYPES = [('', 'Všetky typy'), ('byt', 'Byt'), ('dom', 'Rodinný dom'), ('pozemok', 'Pozemok'), ('komercne', 'Komerčné / priemyselné'), ('nebyt', 'Nebytový priestor')]
 ROOMS = [('', 'Všetky'), ('1', '1'), ('2', '2'), ('3', '3'), ('4', '4'), ('5', '5+')]
@@ -64,8 +65,9 @@ CARD = '''<article %(attrs)s style="background: #FFFFFF; border: 1px solid #E4DF
 HYPO_RATE, HYPO_YEARS, HYPO_LTV = 3.5, 30, 0.8
 HYPO_NOTE = ('* Orientačná mesačná splátka pri financovaní 80 % ceny, splatnosti 30 rokov a úroku 3,5 % p. a. '
              'Presnú ponuku z bánk vám pripravíme bezplatne.')
-AREA_TXT = {'Vlckovce.dc.html': '77,64 m²', 'Formula.dc.html': '82,92 m²'}
-ROOMS_TXT = {'Trebichava.dc.html': 'pozemok 327 m²'}
+AREA_TXT = {'Vlckovce.dc.html': '77,64 m²', 'Formula.dc.html': '82,92 m²', 'Brunovce.dc.html': 'cca 400 m²'}
+ROOMS_TXT = {'Trebichava.dc.html': 'pozemok 327 m²', 'Brunovce.dc.html': 'pozemok 1 600 m²'}
+KIND_TXT = {'Brunovce.dc.html': 'Polyfunkčný objekt'}
 
 
 def _num(n):
@@ -83,6 +85,7 @@ def _enrich(d):
     d['tagstyle'] = PREMIUM_TAG.get(d['href'], 'background: #001939; color: #F7F5F0')
     d['kind'] = ('%d-izbový byt' % r if r else 'Byt') if t == 'byt' else 'Rodinný dom' if t == 'dom' else (
         'Priemyselný pozemok' if d['kom'] else 'Stavebný pozemok' if t == 'pozemok' else 'Nebytový priestor')
+    d['kind'] = KIND_TXT.get(d['href'], d['kind'])
     if d['deal'] == 'prenajom':
         d['kind'] += ' · prenájom'
     d['areaT'] = AREA_TXT.get(d['href'], _num(d['area']) + ' m²')
