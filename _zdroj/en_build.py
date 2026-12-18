@@ -183,8 +183,7 @@ def add_switch(h, lang, page):
     url_en = seo.SITE + 'en/' + ('' if page == 'index.html' else page)
     alt = ('<link rel="alternate" hreflang="sk" href="%s">\n<link rel="alternate" hreflang="en" href="%s">\n'
            '<link rel="alternate" hreflang="x-default" href="%s">\n') % (url_sk, url_en, url_sk)
-    if 'hreflang="x-default"' not in h and page not in SK_ONLY:
-        h = h.replace('</head>', alt + '</head>', 1)
+    # EN is noindex (Google should show Slovak), so no hreflang alternates
     return h
 
 
@@ -207,6 +206,9 @@ def listing_meta_en(L):
 
 def fix_head_en(h, page):
     h = h.replace('<html lang="sk">', '<html lang="en">', 1)
+    # Google should always show the Slovak site; EN stays reachable via the switch
+    if 'name="robots"' not in h:
+        h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, follow">', 1)
     url_sk = seo.SITE + ('' if page == 'index.html' else page)
     url_en = seo.SITE + 'en/' + ('' if page == 'index.html' else page)
     h = h.replace('<link rel="canonical" href="%s">' % url_sk, '<link rel="canonical" href="%s">' % url_en)
@@ -254,9 +256,9 @@ def main():
         en = en.replace('0949 888 663', '+421 949 888 663').replace('0904 255 252', '+421 904 255 252')
         open(os.path.join(EN, f), 'w').write(add_switch(en, 'en', f))
         open(os.path.join(SITE, f), 'w').write(add_switch(sk, 'sk', f))
-    # sitemap with both languages
+    # sitemap: Slovak only (EN pages are noindex)
     sm = open(os.path.join(SITE, 'sitemap.xml')).read()
-    if '/en/' not in sm:
+    if False:
         rows = re.findall(r'<url>.*?</url>\n', sm)
         en_rows = [r.replace('<loc>https://lumera.sk/', '<loc>https://lumera.sk/en/') for r in rows
                    if not any('/' + f + '<' in r for f in SK_ONLY)]
