@@ -626,7 +626,7 @@ def _section(key, L, g):
     return '''<!-- %(marker)s -->
 <section id="detail-%(key)s" style="padding: 40px 0 96px">
 <div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 28px">
-<nav aria-label="Navigácia" style="font-size: 14px; color: #4A5566"><a href="#ponuka">Ponuka nehnuteľností</a> <span aria-hidden="true">›</span> %(title)s</nav>
+<nav aria-label="Navigácia" style="font-size: 14px; color: #4A5566"><a href="ponuka.html">Ponuka nehnuteľností</a> <span aria-hidden="true">›</span> %(title)s</nav>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="align-self: flex-start; background: %(tag_bg)s; color: %(tag_fg)s; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; padding: 6px 10px; border-radius: 3px">%(tag)s</span>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; color: #001939">%(title)s</h1>
