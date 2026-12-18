@@ -232,6 +232,8 @@ def fix_head_en(h, page):
     h = h.replace('"areaServed": "Trenčín a okolie"', '"areaServed": "Trenčín and surroundings"')
     # assets live one level up
     h = ASSET_RX.sub(lambda m: m.group(1) + '../' + m.group(2) + '"', h)
+    # gallery photo lists inside scripts (var F=["img/..."])
+    h = re.sub(r'(["\'])img/', r'\1../img/', h)
     h = h.replace("url('img/", "url('../img/").replace('url(img/', 'url(../img/').replace('url("img/', 'url("../img/')
     h = h.replace('<link rel="icon" href="logo.png">', '<link rel="icon" href="../logo.png">')
     return h
