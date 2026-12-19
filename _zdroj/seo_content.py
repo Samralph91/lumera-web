@@ -130,7 +130,7 @@ POSTS = [
       ('cta', 'Chcete to mať bez starostí? Všetky kroky – od nacenenia po kataster – vybavíme za vás.'),
     ]),
   dict(
-    file='blog-dan-z-predaja-nehnutelnosti.html', date='2026-11-02',
+    file='blog-dan-z-predaja-nehnutelnosti.html', date='2026-11-09',
     title='Daň pri predaji nehnuteľnosti: kedy ju platíte a kedy nie',
     desc='Kedy je predaj bytu alebo domu oslobodený od dane? Pravidlo 5 rokov, zdedená nehnuteľnosť, výdavky, ktoré si môžete odpočítať, a termín daňového priznania.',
     lead='Pri predaji nehnuteľnosti sa mnohí predávajúci obávajú dane. V mnohých prípadoch ju však neplatíte vôbec. Rozhoduje najmä to, ako dlho nehnuteľnosť vlastníte.',
@@ -149,7 +149,7 @@ POSTS = [
       ('cta', 'Plánujete predaj a nie ste si istí, či budete platiť daň? Prejdeme to spolu pri bezplatnej konzultácii.'),
     ]),
   dict(
-    file='blog-hypoteka-2027-zmeny.html', date='2026-11-02',
+    file='blog-hypoteka-2027-zmeny.html', date='2026-11-16',
     title='Hypotéky od roku 2027: mladí až 90 %, investori najviac 70 %',
     desc='Národná banka Slovenska mení od 1. januára 2027 pravidlá hypoték. Kto dostane úver až do 90 % hodnoty nehnuteľnosti, pre koho platí 80 % a kedy len 70 %.',
     lead='Národná banka Slovenska schválila zmeny pravidiel pre hypotéky, ktoré platia od 1. januára 2027. Mladým ľuďom uľahčia prvé bývanie, kupujúcim ďalších investičných bytov naopak sprísnia financovanie.',
@@ -167,7 +167,7 @@ POSTS = [
       ('cta', 'Chcete vedieť, akú hypotéku dostanete? Porovnáme ponuky bánk a vybavíme úver od žiadosti až po čerpanie – bezplatne.'),
     ]),
   dict(
-    file='blog-ako-pripravit-nehnutelnost-na-predaj.html', date='2026-11-02',
+    file='blog-ako-pripravit-nehnutelnost-na-predaj.html', date='2026-11-23',
     title='Ako pripraviť nehnuteľnosť na predaj: 9 tipov, ktoré zvýšia cenu',
     desc='Prvý dojem rozhoduje. Ako pripraviť byt alebo dom na fotenie a obhliadky – upratanie, drobné opravy, home staging, svetlo a vôňa. Praktické tipy od makléra.',
     lead='Kupujúci sa rozhodujú očami a emóciou. Pár drobností pred fotením a obhliadkami môže rozhodnúť o tom, či sa nehnuteľnosť predá rýchlo a za dobrú cenu.',

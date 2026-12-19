@@ -256,6 +256,9 @@ def main():
         for sk_only in SK_ONLY:
             en = en.replace('href="%s"' % sk_only, 'href="../%s"' % sk_only)
         en = en.replace('0949 888 663', '+421 949 888 663').replace('0904 255 252', '+421 904 255 252')
+        # English decimal point in areas (82,92 m² -> 82.92 m²); thousands (15,843) have 3 digits and stay
+        en = re.sub(r'(?<![\d,])(\d+),(\d{1,2})(\s?m²)', r'\1.\2\3', en)
+        en = re.sub(r'(\d[\d ]*) € / m² úžitkovej plochy', r'€\1 / m² of usable area', en)
         open(os.path.join(EN, f), 'w').write(add_switch(en, 'en', f))
         open(os.path.join(SITE, f), 'w').write(add_switch(sk, 'sk', f))
     # sitemap: Slovak only (EN pages are noindex)

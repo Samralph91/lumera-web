@@ -613,7 +613,7 @@ def _state(key, L):
         return dict(tag='PREDANÉ', tag_bg='#D9AE52', tag_fg='#001939', price='Predané',
                     per_m2='Podobnú nehnuteľnosť vám radi nájdeme.', cta='Chcem podobnú nehnuteľnosť', extra_links='')
     return dict(tag=L['tag'], tag_bg=L.get('tag_bg', '#001939'), tag_fg=L.get('tag_fg', '#F7F5F0'), price=L['price'], per_m2=L['per_m2'], cta='Dohodnúť obhliadku',
-                extra_links='<a href="#hypoteka" style="text-align: center; font-weight: 700; font-size: 15px; padding: 6px">Vypočítať hypotéku →</a>\n'
+                extra_links='<a href="hypoteky.html" style="text-align: center; font-weight: 700; font-size: 15px; padding: 6px">Vypočítať hypotéku →</a>\n'
                             '<a href="%s" style="text-align: center; font-size: 14px; color: #4A5566">Inzerát na nehnutelnosti.sk ↗</a>' % L['inzerat'])
 
 

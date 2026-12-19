@@ -204,6 +204,10 @@ for dc_name, static_name, title, *_ in pages.PAGES:
     for d, st in pages.STATIC_NAME.items():
         body = body.replace('href="%s"' % d, 'href="%s"' % st)
     assert '.dc.html' not in body, static_name
+    # every page needs one H1 for Google: promote the first H2 (look unchanged, styles are inline)
+    if '<h1' not in body and '<h2' in body:
+        i = body.index('<h2'); j = body.index('</h2>', i)
+        body = body[:i] + '<h1' + body[i + 3:j] + '</h1>' + body[j + 5:]
     scripts = extra + (hypo.STATIC_SCRIPT if 'id="h-price"' in body else '') + (nacenenie.STATIC_SCRIPT if 'id="nac-form"' in body else '')
     helmet_css = re.search(r'<helmet>.*?<style>(.*?)</style>', open(os.path.join(SP, 'lumera/project', dc_name)).read(), re.S).group(1)
     lkey = dc_name[:-8].lower()
