@@ -127,6 +127,8 @@ def cmd_set_price(key, value):
 def cmd_sold(key, flag=True):
     dc_of(key)
     s = state()
+    if flag and key in s.get('paused', {}):
+        raise SystemExit('NOT marked sold – %s is paused: %s' % (key, s['paused'][key]))
     sold = set(s.get('sold', []))
     (sold.add if flag else sold.discard)(key)
     s['sold'] = sorted(sold)
