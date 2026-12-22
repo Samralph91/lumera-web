@@ -269,7 +269,7 @@ class Component extends DCLogic {
       on_okres: set('f_okres'), on_cod: set('f_cod'), on_cdo: set('f_cdo'), on_vod: set('f_vod'), on_vdo: set('f_vdo'), on_sort: set('f_sort'),
       on_nov: (e) => this.setState({ f_nov: e.target.checked }), on_park: (e) => this.setState({ f_park: e.target.checked }),
       reset: () => this.setState({ f_deal: 'kupa', f_type: '', f_rooms: '', f_okres: '', f_cod: '', f_cdo: '', f_vod: '', f_vdo: '', f_nov: false, f_park: false, f_sort: 'odp' }),
-      results: r, none: c === 0, top: ["Formula.dc.html", "Mitice.dc.html", "Byt28.dc.html", "Zamarovce.dc.html"].map((h) => L.find((x) => x.href === h)),
+      results: r, none: c === 0, top: ["Formula.dc.html", "Turna2.dc.html", "Byt28.dc.html", "Zamarovce.dc.html"].map((h) => L.find((x) => x.href === h)),
       count: c === 1 ? 'Nájdená 1 nehnuteľnosť' : (c >= 2 && c <= 4 ? 'Nájdené ' + c + ' nehnuteľnosti' : 'Nájdených ' + c + ' nehnuteľností')
     };
   }

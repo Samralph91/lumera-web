@@ -334,7 +334,7 @@ HOME_SCRIPT = '''<script>
 
 FOOT = '<p style="margin: 0; font-size: 13px; color: #4A5566">' + HYPO_NOTE + ' <a href="hypoteky.html">Vypočítať vlastnú splátku →</a></p>\n'
 DC_CARD = CARD % dict({k: '{{item.%s}}' % k for k in DC_FIELDS}, attrs='')
-TOP = ['Formula.dc.html', 'Mitice.dc.html', 'Byt28.dc.html', 'Zamarovce.dc.html']
+TOP = ['Formula.dc.html', 'Turna2.dc.html', 'Byt28.dc.html', 'Zamarovce.dc.html']
 
 
 def top_dc():
