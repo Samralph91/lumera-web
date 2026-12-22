@@ -642,9 +642,9 @@ def is_sold(key):
     return key in SOLD
 
 
-# temporarily withdrawn (NOT sold): page stays reachable but is out of the offer, sitemap and Google
+# 'hidden' in sync_state.json (NOT sold): page stays reachable but is out of the offer, sitemap and Google
 try:
-    PAUSED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync_state.json'))).get('paused', {}))
+    PAUSED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync_state.json'))).get('hidden', []))
 except (OSError, ValueError):
     PAUSED = set()
 

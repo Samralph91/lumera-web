@@ -40,10 +40,6 @@
    "price": 0
   },
   {
-   "id": "Ju5iHXyx7z7",
-   "price": 550000
-  },
-  {
    "id": "JuYaNZ8aLO5",
    "price": 0
   },
@@ -70,16 +66,20 @@
   {
    "id": "JuwF0qyV0_S",
    "price": 350000
+  },
+  {
+   "id": "JuXjZFOXi57",
+   "price": 495000
   }
  ],
- "snapshot_date": "2026-12-08",
+ "snapshot_date": "2026-12-23",
  "not_on_site": {
   "JuOmHgaAqgN": "Rekreačný areál s jazerom pri Trenčianskych Tepliciach (1. inzerát) – čaká na pridanie na web; Samuel chcel fotky poslať sám, navrhnuté spojiť s JuwF0qyV0_S do jednej stránky.",
   "JuwF0qyV0_S": "Rekreačný areál s jazerom pri Trenčianskych Tepliciach (2. inzerát, rovnaká nehnuteľnosť) – spojiť s JuOmHgaAqgN.",
-  "Jutneee1ns_": "Dopyt 'Hľadáme priemyselný pozemok – Trenčín a okolie' – nie je to nehnuteľnosť na predaj; na web patrí len ako sekcia 'Hľadáme pre klientov', ak to Samuel schváli.",
-  "JuXjZFOXi57": "2 rodinné domy, Trenčianska Turná (Lúčna), 495 000 € – stránka sa pripravuje v osobitnom chate so Samuelom, čaká na jeho „nahraj to“. Nepripravovať druhýkrát."
+  "Jutneee1ns_": "Dopyt 'Hľadáme priemyselný pozemok – Trenčín a okolie' – nie je to nehnuteľnosť na predaj; na web patrí len ako sekcia 'Hľadáme pre klientov', ak to Samuel schváli."
  },
  "paused": {
-  "nitra": "Pozemok Nitrianske Hrnčiarovce (Ju5iHXyx7z7) NIE JE predaný – Samuel ho 23. 12. 2026 dočasne stiahol z predaja. Nikdy neoznačovať ako PREDANÉ. Keď sa na nehnutelnosti.sk znova objaví (aj pod novým ID), vrátiť ho do ponuky a dať vedieť Samuelovi."
- }
+  "nitra": "Pozemok Nitrianske Hrnčiarovce (Ju5iHXyx7z7) NIE JE predaný – Samuel ho 23. 12. 2026 dočasne stiahol z nehnutelnosti.sk. Na lumera.sk má podľa neho OSTAŤ v ponuke bez zmeny. Nikdy neoznačovať ako PREDANÉ ani neskrývať."
+ },
+ "hidden": []
 }

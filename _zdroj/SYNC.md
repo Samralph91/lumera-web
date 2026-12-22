@@ -9,7 +9,7 @@ Zdroj webu je v tomto priečinku (`_zdroj/`, GitHub Pages ho nezverejňuje – p
 3. Porovnaj so `snapshot` v `sync_state.json`:
    - **zmena ceny** inzerátu, ktorý je na webe (`python3 sync.py map` ukáže kľúč a súčasnú cenu) → `python3 sync.py set-price <kľúč> <cena>`; robí sa automaticky.
    - **inzerát zmizol** a je na webe → `python3 sync.py sold <kľúč>` (zostane ako referencia so štítkom PREDANÉ); automaticky.
-   - **VÝNIMKA – dočasne stiahnuté** (`paused` v `sync_state.json`): inzerát na portáli chýba, ale nehnuteľnosť nie je predaná. NEOZNAČOVAŤ ako PREDANÉ (`sync.py sold` to odmietne), neopakovať upozornenie každý deň. Keď sa na portáli znova objaví, odstráň kľúč z `paused`, sprav build a daj Samuelovi vedieť.
+   - **VÝNIMKA – dočasne stiahnuté** (`paused` v `sync_state.json`): inzerát na portáli chýba, ale nehnuteľnosť nie je predaná. NEOZNAČOVAŤ ako PREDANÉ (`sync.py sold` to odmietne), neopakovať upozornenie každý deň. Na webe ostáva v ponuke bez zmeny. Keď sa na portáli znova objaví (aj pod novým ID), nie je to nový inzerát: odstráň kľúč z `paused`, uprav odkaz `inzerat` a cenu, doplň ID do `snapshot` a daj Samuelovi vedieť. (Úplné skrytie z ponuky: kľúč do zoznamu `hidden` – len ak to Samuel povie.)
    - **nový inzerát** (ID nie je v snapshot ani v `not_on_site`) → priprav novú stránku (pozri nižšie), ukáž náhľad Samuelovi a nahraj až po jeho „nahraj to“.
    - ID v `not_on_site` sú známe, zatiaľ nepridané – neopakuj upozornenie každý deň (najviac raz týždenne pripomeň).
 4. `python3 sync.py build` → `python3 sync.py publish ..` (z `_zdroj/`), skontroluj `git diff --stat`, commit + push na `main`.
