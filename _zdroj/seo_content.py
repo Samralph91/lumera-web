@@ -2,7 +2,7 @@
 """Texts for the local pages (reality-<mesto>.html) and the blog. Slovak only."""
 
 # listing detail pages by area (static filenames)
-TN = ['byt-formula-trencin.html', 'dom-trencianske-mitice.html', 'byt-28-oktobra.html', 'pozemok-zamarovce.html', 'dom-trencianska-turna.html',
+TN = ['byt-formula-trencin.html', 'dom-trencianske-mitice.html', 'byt-28-oktobra.html', 'pozemok-zamarovce.html', 'dom-trencianska-turna.html', 'domy-trencianska-turna.html',
       'byt-odbojarov-prenajom.html', 'pozemok-svinna.html', 'byt-trencianske-teplice.html']
 
 AREAS = [
@@ -20,7 +20,7 @@ AREAS = [
        ['Pripravíme trhové nacenenie, profesionálne fotky so zábermi z dronu, pri bytoch na rekonštrukciu aj vizualizácie a nehnuteľnosť pred obhliadkami pripravíme formou home stagingu. Obhliadky vedieme sami, preverujeme záujemcov a vyjednávame o cene.',
         'Zmluvy, preverenie listu vlastníctva aj návrh na vklad do katastra vybavíme na jednom mieste. Kupujúcemu pomôžeme s hypotékou, takže obchod nestojí na čakaní na banku.']),
     ],
-    listings=TN[:6], listings_title='Aktuálne nehnuteľnosti v Trenčíne a okolí',
+    listings=TN[:7], listings_title='Aktuálne nehnuteľnosti v Trenčíne a okolí',
     faq=[
       ('Koľko stojí nacenenie nehnuteľnosti v Trenčíne?', 'Nacenenie je bezplatné a nezáväzné. Stačí vyplniť krátky formulár na stránke Nacenenie alebo nám zavolať a odhad trhovej ceny vám pošleme do 24 hodín.'),
       ('Ako dlho trvá predaj bytu v Trenčíne?', 'Závisí najmä od ceny a stavu bytu. Správne nacenený a dobre odprezentovaný byt sa v Trenčíne často predá v priebehu niekoľkých týždňov. Ak potrebujete peniaze hneď, ponúkneme aj výkup.'),

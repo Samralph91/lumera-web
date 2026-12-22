@@ -573,6 +573,59 @@ LISTINGS = {
             ('20.jpg', REAL, '/_blob/95c6237a94e04d97510b18fe940e6ef9'),
         ],
     },
+    'turna2': {
+        'marker': 'DOMY TURNA',
+        'folder': 'dom-turna-2domy',
+        'aspect': '3 / 2',
+        'tag': 'Predaj',
+        'title': '2 rodinné domy na jednom pozemku 1 026 m²',
+        'place': 'Trenčianska Turná, Lúčna ulica – okres Trenčín',
+        'price': '495 000 €',
+        'per_m2': 'Cena za oba domy vrátane pozemku',
+        'facts': [
+            ('Počet domov', '2 samostatné rodinné domy'), ('Pozemok', '1 026 m²'), ('Prvý dom', 'cca 190 m² (prízemie 73 m², poschodie 116 m²) + suterén'),
+            ('Stav prvého domu', 'po rozsiahlej rekonštrukcii, na dokončenie'),
+            ('Druhý dom', 'obývačka, spálňa, kuchyňa, kúpeľňa, zimná záhrada'), ('Zastavaná plocha', '220 m²'),
+            ('Konštrukcia', 'tehlová, železobetónová'), ('Rok výstavby', '1990 – 2009'), ('Terén', 'rovinatý'),
+            ('Voda', 'verejný vodovod'), ('Elektrina', '230 V'), ('Plyn', 'pri pozemku'), ('Energetický certifikát', 'v príprave'),
+        ],
+        'desc': [
+            'V kľudnej a tichej ulici obľúbenej obce Trenčianska Turná, len pár minút od Trenčína, ponúkame na predaj 2 rodinné domy na spoločnom pozemku s rozlohou 1 026 m². Hodia sa na dvojgeneračné bývanie aj na spojenie bývania s podnikaním, napríklad ako sídlo firmy, kancelária, salón či priestor na poskytovanie služieb. Zaujímavou možnosťou je aj prenájom jedného z domov.',
+            'Prvý rodinný dom je po rozsiahlej rekonštrukcii. Má suterén, prízemie s plochou 73 m² a poschodie s plochou 116 m², spolu približne 190 m². Na prízemí aj na poschodí je prístavba, k dispozícii je výstup na terasu a do záhrady. Dom je potrebné dokončiť, interiér si tak prispôsobíte podľa svojho vkusu.',
+            'Druhý rodinný dom stojí v zadnej časti pozemku. Tvorí ho obývačka, spálňa, kuchyňa, kúpeľňa, chodba, technická miestnosť a obmurovaná zimná záhrada.',
+            'Pozemok je slnečný a rovinatý, s priestorom na posedenie, bazén, detské ihrisko či garáž. Patrí k nemu dlhá záhrada na oddych aj pestovanie. Občianska vybavenosť je v pešej vzdialenosti.',
+            'Cena 495 000 € je za oba rodinné domy vrátane pozemku. Pomôžeme vám aj s hypotekárnym úverom, od výberu banky až po vybavenie podkladov. Možnosti dvoch domov na jednom pozemku najlepšie posúdite priamo na mieste – dohodnite si obhliadku.',
+        ],
+        'note': 'Vizualizácie ukazujú, ako by mohol prvý dom vyzerať po dokončení. Nie sú fotografiami súčasného stavu.',
+        'inzerat': 'https://www.nehnutelnosti.sk/detail/JuXjZFOXi57/lumera-na-predaj-2-rodinne-domy-na-jednom-pozemku-1-026-m2-trencianska-turna',
+        'photos': [
+            ('01.jpg', REAL, 'img/dom-turna-2domy/01.jpg'),
+            ('02.jpg', REAL, 'img/dom-turna-2domy/02.jpg'),
+            ('03.jpg', REAL, 'img/dom-turna-2domy/03.jpg'),
+            ('04.jpg', LOT, 'img/dom-turna-2domy/04.jpg'),
+            ('05.jpg', REAL, 'img/dom-turna-2domy/05.jpg'),
+            ('06.jpg', REAL, 'img/dom-turna-2domy/06.jpg'),
+            ('07.jpg', REAL, 'img/dom-turna-2domy/07.jpg'),
+            ('08.jpg', REAL, 'img/dom-turna-2domy/08.jpg'),
+            ('09.jpg', REAL, 'img/dom-turna-2domy/09.jpg'),
+            ('10.jpg', REAL, 'img/dom-turna-2domy/10.jpg'),
+            ('11.jpg', REAL, 'img/dom-turna-2domy/11.jpg'),
+            ('12.jpg', REAL, 'img/dom-turna-2domy/12.jpg'),
+            ('13.jpg', REAL, 'img/dom-turna-2domy/13.jpg'),
+            ('14.jpg', REAL, 'img/dom-turna-2domy/14.jpg'),
+            ('15.jpg', REAL, 'img/dom-turna-2domy/15.jpg'),
+            ('16.jpg', REAL, 'img/dom-turna-2domy/16.jpg'),
+            ('17.jpg', REAL, 'img/dom-turna-2domy/17.jpg'),
+            ('18.jpg', REAL, 'img/dom-turna-2domy/18.jpg'),
+            ('19.jpg', VIS, 'img/dom-turna-2domy/19.jpg'),
+            ('20.jpg', VIS, 'img/dom-turna-2domy/20.jpg'),
+            ('21.jpg', VIS, 'img/dom-turna-2domy/21.jpg'),
+            ('22.jpg', VIS, 'img/dom-turna-2domy/22.jpg'),
+            ('23.jpg', VIS, 'img/dom-turna-2domy/23.jpg'),
+            ('24.jpg', VIS, 'img/dom-turna-2domy/24.jpg'),
+            ('25.jpg', VIS, 'img/dom-turna-2domy/25.jpg'),
+        ],
+    },
 }
 
 
@@ -587,6 +640,17 @@ except (OSError, ValueError):
 
 def is_sold(key):
     return key in SOLD
+
+
+# temporarily withdrawn (NOT sold): page stays reachable but is out of the offer, sitemap and Google
+try:
+    PAUSED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync_state.json'))).get('paused', {}))
+except (OSError, ValueError):
+    PAUSED = set()
+
+
+def is_paused(key):
+    return key in PAUSED
 
 
 def _agent(L):
@@ -612,6 +676,9 @@ def _state(key, L):
     if is_sold(key):
         return dict(tag='PREDANÉ', tag_bg='#D9AE52', tag_fg='#001939', price='Predané',
                     per_m2='Podobnú nehnuteľnosť vám radi nájdeme.', cta='Chcem podobnú nehnuteľnosť', extra_links='')
+    if is_paused(key):
+        return dict(tag='MIMO PONUKY', tag_bg='#4A5566', tag_fg='#FFFFFF', price='Momentálne mimo ponuky',
+                    per_m2='Nehnuteľnosť je dočasne stiahnutá z predaja. Podobnú vám radi nájdeme.', cta='Chcem podobnú nehnuteľnosť', extra_links='')
     return dict(tag=L['tag'], tag_bg=L.get('tag_bg', '#001939'), tag_fg=L.get('tag_fg', '#F7F5F0'), price=L['price'], per_m2=L['per_m2'], cta='Dohodnúť obhliadku',
                 extra_links='<a href="hypoteky.html" style="text-align: center; font-weight: 700; font-size: 15px; padding: 6px">Vypočítať hypotéku →</a>\n'
                             '<a href="%s" style="text-align: center; font-size: 14px; color: #4A5566">Inzerát na nehnutelnosti.sk ↗</a>' % L['inzerat'])

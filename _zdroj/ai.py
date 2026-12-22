@@ -88,7 +88,7 @@ def llms_txt():
         '- [Kontakt](%skontakt.html)' % SITE, '',
         '## Lokality', ] + ['- [%s](%s%s)' % (a['h1'], SITE, a['file']) for a in AREAS] + ['', '## Aktuálna ponuka']
     for key, L in listing.LISTINGS.items():
-        if listing.is_sold(key):
+        if listing.is_sold(key) or listing.is_paused(key):
             continue
         import pages
         static = next(s for d, s, *_ in pages.PAGES if d[:-8].lower() == key)

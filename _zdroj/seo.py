@@ -19,7 +19,9 @@ PRIORITY = {'index.html': '1.0', 'ponuka.html': '0.9', 'chcem-predat.html': '0.8
 
 def listing_meta(L):
     facts = dict(L['facts'])
-    bits = [L['price']]
+    import listing
+    paused = any(v is L and listing.is_paused(k) for k, v in listing.LISTINGS.items())
+    bits = ['Momentálne mimo ponuky' if paused else L['price']]
     for k in ('Výmera', 'Výmera bytu', 'Úžitková plocha'):
         if k in facts:
             bits.append(facts[k].split(' (')[0]); break

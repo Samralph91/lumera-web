@@ -19,6 +19,7 @@ FACTS = {
     'Vlckovce.dc.html':   dict(deal='kupa', type='byt', okres='Trnava', price=199900, area=78, rooms=3, nov=False, park=False, order=9, kom=False),
     'Nitra.dc.html':      dict(deal='kupa', type='pozemok', okres='Nitra', price=550000, area=15843, rooms=0, nov=False, park=False, order=10, kom=True),
     'Turna.dc.html':      dict(deal='kupa', type='dom', okres='Trenčín', price=459900, area=110, rooms=4, nov=True, park=True, order=11, kom=False),
+    'Turna2.dc.html':     dict(deal='kupa', type='dom', okres='Trenčín', price=495000, area=190, rooms=0, nov=False, park=False, order=0.7, kom=False),
     'Odbojarov.dc.html':  dict(deal='prenajom', type='byt', okres='Trenčín', price=650, area=45, rooms=2, nov=True, park=True, order=12, kom=False),
 }
 OKRESY = ['Trenčín', 'Bánovce nad Bebravou', 'Myjava', 'Malacky', 'Nitra', 'Nové Mesto nad Váhom', 'Trnava']
@@ -66,8 +67,8 @@ HYPO_RATE, HYPO_YEARS, HYPO_LTV = 3.5, 30, 0.8
 HYPO_NOTE = ('* Orientačná mesačná splátka pri financovaní 80 % ceny, splatnosti 30 rokov a úroku 3,5 % p. a. '
              'Presnú ponuku z bánk vám pripravíme bezplatne.')
 AREA_TXT = {'Vlckovce.dc.html': '77,64 m²', 'Formula.dc.html': '82,92 m²', 'Brunovce.dc.html': 'cca 400 m²'}
-ROOMS_TXT = {'Trebichava.dc.html': 'pozemok 327 m²', 'Brunovce.dc.html': 'pozemok 1 600 m²'}
-KIND_TXT = {'Brunovce.dc.html': 'Polyfunkčný objekt'}
+ROOMS_TXT = {'Turna2.dc.html': 'pozemok 1 026 m²', 'Trebichava.dc.html': 'pozemok 327 m²', 'Brunovce.dc.html': 'pozemok 1 600 m²'}
+KIND_TXT = {'Turna2.dc.html': '2 rodinné domy', 'Brunovce.dc.html': 'Polyfunkčný objekt'}
 
 
 def _num(n):
@@ -104,7 +105,8 @@ DC_CARD = None  # set below
 
 def _sold(href):
     import listing
-    return listing.is_sold(href[:-len('.dc.html')].lower())
+    k = href[:-len('.dc.html')].lower()
+    return listing.is_sold(k) or listing.is_paused(k)
 
 
 def listings(source_text):

@@ -216,6 +216,8 @@ for dc_name, static_name, title, *_ in pages.PAGES:
     else:
         desc, img = seo.DESC[static_name], seo.SITE + 'trencin.jpg'
     page_head = head.replace('%%TITLE%%', title).replace('%%META%%', seo.head_tags(static_name, title, desc, img)).replace('</style>', helmet_css + '\n</style>', 1)
+    if listing.is_paused(lkey):
+        page_head = page_head.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex, follow">', 1)
     body = body.replace('%%NEXT%%', seo.SITE + static_name + '?odoslane=1')
     open(os.path.join(OUT, static_name), 'w').write(page_head + body + scripts + tail)
 shutil.copy(SP + '/lumera/logo3.png', OUT + '/logo.png')
@@ -223,7 +225,7 @@ shutil.copy(SP + '/lumera/trencin.jpg', OUT + '/trencin.jpg')
 shutil.copy(SP + '/lumera/samuel.jpg', OUT + '/samuel.jpg')
 shutil.copy(SP + '/cookies-page.html', OUT + '/cookies.html')
 shutil.copy(SP + '/privacy-page.html', OUT + '/ochrana-osobnych-udajov.html')
-open(OUT + '/sitemap.xml', 'w').write(seo.sitemap([p[1] for p in pages.PAGES] + ['cookies.html', 'ochrana-osobnych-udajov.html']))
+open(OUT + '/sitemap.xml', 'w').write(seo.sitemap([p[1] for p in pages.PAGES if not listing.is_paused(p[0][:-8].lower())] + ['cookies.html', 'ochrana-osobnych-udajov.html']))
 open(OUT + '/robots.txt', 'w').write(seo.ROBOTS)
 for L in listing.LISTINGS.values():
     shutil.copytree(SP + '/lumera/img/' + L['folder'], OUT + '/img/' + L['folder'], dirs_exist_ok=True)

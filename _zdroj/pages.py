@@ -55,10 +55,12 @@ PAGES = [
      ['POZEMOK NITRA', 'KONTAKT'], 2700),
     ('Turna.dc.html', 'dom-trencianska-turna.html', 'Moderný rodinný dom s garážou, Trenčianska Turná – LUMERA Real Estate', None,
      ['DOM TURNA', 'KONTAKT'], 2900),
+    ('Turna2.dc.html', 'domy-trencianska-turna.html', '2 rodinné domy na jednom pozemku, Trenčianska Turná – LUMERA Real Estate', None,
+     ['DOMY TURNA', 'KONTAKT'], 3000),
 ]
 TITLES = {'Predat.dc.html': 'Chcem predať', 'Main.dc.html': 'Domov', 'ONas.dc.html': 'O nás', 'Ponuka.dc.html': 'Ponuka nehnuteľností',
           'Nacenenie.dc.html': 'Nacenenie', 'Vykup.dc.html': 'Výkup nehnuteľností', 'Hypoteky.dc.html': 'Hypotéky',
-          'PravneSluzby.dc.html': 'Právne služby', 'Kontakt.dc.html': 'Kontakt', 'Formula.dc.html': 'Byt Formula', 'Brunovce.dc.html': 'Objekt Brunovce', 'Byt28.dc.html': 'Byt 28. októbra', 'Zamarovce.dc.html': 'Pozemok Zamarovce', 'Trebichava.dc.html': 'Dom Trebichava', 'Myjava.dc.html': 'Byt Myjava', 'Mitice.dc.html': 'Dom Trenčianske Mitice', 'Malacky.dc.html': 'Pozemok Malacky', 'Svinna.dc.html': 'Pozemok Svinná', 'Odbojarov.dc.html': 'Prenájom Odbojárov', 'Teplice.dc.html': 'Byt Trenčianske Teplice', 'Vlckovce.dc.html': 'Byt Vlčkovce', 'Nitra.dc.html': 'Pozemok Nitrianske Hrnčiarovce', 'Turna.dc.html': 'Dom Trenčianska Turná'}
+          'PravneSluzby.dc.html': 'Právne služby', 'Kontakt.dc.html': 'Kontakt', 'Formula.dc.html': 'Byt Formula', 'Brunovce.dc.html': 'Objekt Brunovce', 'Byt28.dc.html': 'Byt 28. októbra', 'Zamarovce.dc.html': 'Pozemok Zamarovce', 'Trebichava.dc.html': 'Dom Trebichava', 'Myjava.dc.html': 'Byt Myjava', 'Mitice.dc.html': 'Dom Trenčianske Mitice', 'Malacky.dc.html': 'Pozemok Malacky', 'Svinna.dc.html': 'Pozemok Svinná', 'Odbojarov.dc.html': 'Prenájom Odbojárov', 'Teplice.dc.html': 'Byt Trenčianske Teplice', 'Vlckovce.dc.html': 'Byt Vlčkovce', 'Nitra.dc.html': 'Pozemok Nitrianske Hrnčiarovce', 'Turna.dc.html': 'Dom Trenčianska Turná', 'Turna2.dc.html': '2 domy Trenčianska Turná'}
 
 # where each in-page anchor lives once the site is split into pages
 ANCHOR_PAGE = {'domov': 'Main.dc.html', 'sluzby': 'Main.dc.html', 'o-nas': 'ONas.dc.html', 'ponuka': 'Ponuka.dc.html',
